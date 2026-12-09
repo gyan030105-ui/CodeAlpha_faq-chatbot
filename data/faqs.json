@@ -1,0 +1,14 @@
+{"faqs": [
+  {"question": "How can I track my order?", "answer": "Open Your Account > Orders, select the order, and choose Track package. We also email a tracking link when your order ships."},
+  {"question": "What is your return policy?", "answer": "Most unused items can be returned within 30 days of delivery in their original packaging. Start a return from Your Account > Orders."},
+  {"question": "How long does shipping take?", "answer": "Standard shipping usually takes 3–5 business days after dispatch. Delivery estimates are shown at checkout and in your shipping confirmation."},
+  {"question": "Do you offer free shipping?", "answer": "Standard shipping is free on orders over $50 before taxes and discounts. Orders below that amount show the shipping fee at checkout."},
+  {"question": "Which payment methods do you accept?", "answer": "We accept Visa, Mastercard, American Express, PayPal, and eligible store gift cards. Available options appear at checkout."},
+  {"question": "Can I cancel or change my order?", "answer": "You can request a change or cancellation before the order enters fulfillment. Visit Your Account > Orders as soon as possible; shipped orders cannot be changed."},
+  {"question": "How do I get a refund?", "answer": "After we receive and inspect a return, approved refunds are sent to the original payment method, usually within 5–10 business days."},
+  {"question": "What should I do if my item arrives damaged?", "answer": "Contact our support team within 7 days of delivery with your order number and photos of the damage. We will help arrange a replacement or refund."},
+  {"question": "Do you ship internationally?", "answer": "We currently ship to the United States and Canada. Enter your address at checkout to confirm service and see any applicable delivery charges."},
+  {"question": "How can I contact customer support?", "answer": "Email help@example-store.com or use the Contact Us form. Our support team replies Monday through Friday, usually within one business day."},
+  {"question": "Can I use more than one discount code?", "answer": "Only one discount code can be applied per order. Some promotions cannot be combined with sale prices or other offers."},
+  {"question": "How do I reset my password?", "answer": "Select Sign in, then Forgot password. Enter the email address on your account and follow the reset link we send you."}
+]}
